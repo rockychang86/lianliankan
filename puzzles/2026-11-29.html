@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>词语连连看 — 2026-11-29</title>
+  <link rel="stylesheet" href="../assets/game.css">
+</head>
+<body>
+  <div class="page">
+    <header class="site-header">
+      <h1>词语连连看</h1>
+      <p class="date">2026-11-29</p>
+    </header>
+    <p class="instructions">选择 4 个你认为相关的词语，然后点击「提交」。</p>
+    <div class="mistakes-wrap">
+      <div class="mistakes">剩余机会：<span id="mistake-count">4</span> 次 <span class="dots" id="mistake-dots"></span></div>
+      <div id="flash-message" class="flash-overlay"></div>
+    </div>
+    <div class="solved-groups" id="solved-groups"></div>
+    <div class="grid" id="grid"></div>
+    <div class="controls">
+      <button class="primary" id="submit-btn" disabled>提交</button>
+    </div>
+    <div class="overlay hidden" id="overlay"></div>
+    <footer class="site-footer">
+      <a href="../archive.html">往期回顾</a> &middot; <a href="../index.html">今日题目</a>
+    </footer>
+  </div>
+  <script>
+    const PUZZLE_DATA = {"date": "2026-11-29", "categories": [{"name": "家畜家禽", "difficulty": "yellow", "words": ["水牛", "山羊", "母鸡", "肥猪"]}, {"name": "猛兽", "difficulty": "green", "words": ["老虎", "狮子", "黑熊", "灰狼"]}, {"name": "水生动物", "difficulty": "blue", "words": ["鲨鱼", "海豚", "螃蟹", "海狮"]}, {"name": "爬行动物", "difficulty": "purple", "words": ["壁虎", "蟒蛇", "蜥蜴", "变色龙"]}]};
+  </script>
+  <script src="../assets/game.js"></script>
+</body>
+</html>

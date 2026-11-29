@@ -1,0 +1,25 @@
+{
+  "date": "2026-11-29",
+  "categories": [
+    {
+      "name": "家畜家禽",
+      "difficulty": "yellow",
+      "words": ["水牛", "山羊", "母鸡", "肥猪"]
+    },
+    {
+      "name": "猛兽",
+      "difficulty": "green",
+      "words": ["老虎", "狮子", "黑熊", "灰狼"]
+    },
+    {
+      "name": "水生动物",
+      "difficulty": "blue",
+      "words": ["鲨鱼", "海豚", "螃蟹", "海狮"]
+    },
+    {
+      "name": "爬行动物",
+      "difficulty": "purple",
+      "words": ["壁虎", "蟒蛇", "蜥蜴", "变色龙"]
+    }
+  ]
+}
