@@ -1,0 +1,25 @@
+{
+  "date": "2026-11-30",
+  "categories": [
+    {
+      "name": "飞行器",
+      "difficulty": "yellow",
+      "words": ["飞机", "直升机", "滑翔机", "热气球"]
+    },
+    {
+      "name": "水上交通",
+      "difficulty": "green",
+      "words": ["帆船", "轮船", "皮划艇", "摩托艇"]
+    },
+    {
+      "name": "轨道交通",
+      "difficulty": "blue",
+      "words": ["火车", "地铁", "高铁", "缆车"]
+    },
+    {
+      "name": "公路车辆",
+      "difficulty": "purple",
+      "words": ["汽车", "公交车", "摩托车", "自行车"]
+    }
+  ]
+}
