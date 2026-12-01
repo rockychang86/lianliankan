@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-01",
+  "categories": [
+    {
+      "name": "医疗",
+      "difficulty": "yellow",
+      "words": ["医生", "护士", "牙医", "药师"]
+    },
+    {
+      "name": "教育",
+      "difficulty": "green",
+      "words": ["教师", "教授", "校长", "班主任"]
+    },
+    {
+      "name": "餐饮",
+      "difficulty": "blue",
+      "words": ["厨师", "面点师", "服务员", "收银员"]
+    },
+    {
+      "name": "演艺",
+      "difficulty": "purple",
+      "words": ["演员", "歌手", "导演", "魔术师"]
+    }
+  ]
+}
