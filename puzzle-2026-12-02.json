@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-02",
+  "categories": [
+    {
+      "name": "亚洲国家",
+      "difficulty": "yellow",
+      "words": ["日本", "韩国", "泰国", "印度"]
+    },
+    {
+      "name": "欧洲国家",
+      "difficulty": "green",
+      "words": ["法国", "德国", "英国", "意大利"]
+    },
+    {
+      "name": "美洲国家",
+      "difficulty": "blue",
+      "words": ["美国", "加拿大", "巴西", "墨西哥"]
+    },
+    {
+      "name": "非洲国家",
+      "difficulty": "purple",
+      "words": ["埃及", "肯尼亚", "南非", "摩洛哥"]
+    }
+  ]
+}
