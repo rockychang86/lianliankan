@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-03",
+  "categories": [
+    {
+      "name": "汽水",
+      "difficulty": "yellow",
+      "words": ["可乐", "雪碧", "芬达", "苏打水"]
+    },
+    {
+      "name": "果汁",
+      "difficulty": "green",
+      "words": ["橙汁", "西瓜汁", "葡萄汁", "芒果汁"]
+    },
+    {
+      "name": "茶",
+      "difficulty": "blue",
+      "words": ["绿茶", "红茶", "白茶", "乌龙"]
+    },
+    {
+      "name": "酒",
+      "difficulty": "purple",
+      "words": ["白酒", "啤酒", "红酒", "黄酒"]
+    }
+  ]
+}
