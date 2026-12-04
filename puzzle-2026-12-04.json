@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-04",
+  "categories": [
+    {
+      "name": "球类运动",
+      "difficulty": "yellow",
+      "words": ["篮球", "足球", "排球", "网球"]
+    },
+    {
+      "name": "水上运动",
+      "difficulty": "green",
+      "words": ["游泳", "跳水", "冲浪", "赛艇"]
+    },
+    {
+      "name": "冰雪运动",
+      "difficulty": "blue",
+      "words": ["滑雪", "滑冰", "冰壶", "冰球"]
+    },
+    {
+      "name": "田径运动",
+      "difficulty": "purple",
+      "words": ["跑步", "跳高", "跳远", "标枪"]
+    }
+  ]
+}
