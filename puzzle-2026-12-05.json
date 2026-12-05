@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-05",
+  "categories": [
+    {
+      "name": "夏天",
+      "difficulty": "yellow",
+      "words": ["西瓜", "蝉鸣", "荷花", "台风"]
+    },
+    {
+      "name": "冬天",
+      "difficulty": "green",
+      "words": ["雪花", "饺子", "火锅", "腊梅"]
+    },
+    {
+      "name": "秋天",
+      "difficulty": "blue",
+      "words": ["枫叶", "菊花", "螃蟹", "月饼"]
+    },
+    {
+      "name": "春天",
+      "difficulty": "purple",
+      "words": ["樱花", "柳絮", "春雷", "踏青"]
+    }
+  ]
+}
