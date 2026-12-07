@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-07",
+  "categories": [
+    {
+      "name": "春节",
+      "difficulty": "yellow",
+      "words": ["饺子", "春联", "红包", "鞭炮"]
+    },
+    {
+      "name": "中秋节",
+      "difficulty": "green",
+      "words": ["月饼", "赏月", "灯笼", "桂花"]
+    },
+    {
+      "name": "端午节",
+      "difficulty": "blue",
+      "words": ["粽子", "龙舟", "艾草", "香包"]
+    },
+    {
+      "name": "清明节",
+      "difficulty": "purple",
+      "words": ["扫墓", "青团", "柳枝", "祭祖"]
+    }
+  ]
+}
