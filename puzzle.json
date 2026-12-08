@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-08",
+  "categories": [
+    {
+      "name": "舌尖美味",
+      "difficulty": "yellow",
+      "words": ["车厘子", "新米", "小面", "黄酒"]
+    },
+    {
+      "name": "风景名胜",
+      "difficulty": "green",
+      "words": ["玄武湖", "红石峡", "古北水镇", "避暑山庄"]
+    },
+    {
+      "name": "科技前沿",
+      "difficulty": "blue",
+      "words": ["人形机器人", "卫星", "望远镜", "月壤"]
+    },
+    {
+      "name": "中华传统文化",
+      "difficulty": "purple",
+      "words": ["百戏", "织锦", "那达慕", "二十四节气"]
+    }
+  ]
+}

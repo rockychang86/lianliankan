@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>词语连连看 — 2026-12-08</title>
+  <link rel="stylesheet" href="../assets/game.css">
+</head>
+<body>
+  <div class="page">
+    <header class="site-header">
+      <h1>词语连连看</h1>
+      <p class="date">2026-12-08</p>
+    </header>
+    <p class="instructions">选择 4 个你认为相关的词语，然后点击「提交」。</p>
+    <div class="mistakes-wrap">
+      <div class="mistakes">剩余机会：<span id="mistake-count">4</span> 次 <span class="dots" id="mistake-dots"></span></div>
+      <div id="flash-message" class="flash-overlay"></div>
+    </div>
+    <div class="solved-groups" id="solved-groups"></div>
+    <div class="grid" id="grid"></div>
+    <div class="controls">
+      <button class="primary" id="submit-btn" disabled>提交</button>
+    </div>
+    <div class="overlay hidden" id="overlay"></div>
+    <footer class="site-footer">
+      <a href="../archive.html">往期回顾</a> &middot; <a href="../index.html">今日题目</a>
+    </footer>
+  </div>
+  <script>
+    const PUZZLE_DATA = {"date": "2026-12-08", "categories": [{"name": "舌尖美味", "difficulty": "yellow", "words": ["车厘子", "新米", "小面", "黄酒"]}, {"name": "风景名胜", "difficulty": "green", "words": ["玄武湖", "红石峡", "古北水镇", "避暑山庄"]}, {"name": "科技前沿", "difficulty": "blue", "words": ["人形机器人", "卫星", "望远镜", "月壤"]}, {"name": "中华传统文化", "difficulty": "purple", "words": ["百戏", "织锦", "那达慕", "二十四节气"]}]};
+  </script>
+  <script src="../assets/game.js"></script>
+</body>
+</html>
