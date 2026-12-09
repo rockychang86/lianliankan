@@ -1,25 +1,9 @@
 {
-  "date": "2026-12-08",
+  "date": "2026-12-09",
   "categories": [
-    {
-      "name": "舌尖美味",
-      "difficulty": "yellow",
-      "words": ["车厘子", "新米", "小面", "黄酒"]
-    },
-    {
-      "name": "风景名胜",
-      "difficulty": "green",
-      "words": ["玄武湖", "红石峡", "古北水镇", "避暑山庄"]
-    },
-    {
-      "name": "科技前沿",
-      "difficulty": "blue",
-      "words": ["人形机器人", "卫星", "望远镜", "月壤"]
-    },
-    {
-      "name": "中华传统文化",
-      "difficulty": "purple",
-      "words": ["百戏", "织锦", "那达慕", "二十四节气"]
-    }
+    {"name": "舌尖美味", "difficulty": "yellow", "words": ["苹果糖", "糖炒栗子", "老醋", "红薯"]},
+    {"name": "探月天象", "difficulty": "green", "words": ["嫦娥六号", "月壤", "月球", "超级月亮"]},
+    {"name": "冰雪景观", "difficulty": "blue", "words": ["雾凇", "雪原", "林海", "粉雪"]},
+    {"name": "北方冬日胜地", "difficulty": "purple", "words": ["哈尔滨", "呼伦贝尔", "赤峰", "崇礼"]}
   ]
 }
