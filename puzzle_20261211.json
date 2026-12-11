@@ -1,0 +1,41 @@
+{
+  "date": "2026-12-11",
+  "categories": [
+    {
+      "name": "球类运动",
+      "difficulty": "yellow",
+      "words": ["乒乓球", "羽毛球", "篮球", "斯诺克"],
+      "source": {
+        "title": "WTT香港总决赛：黄镇廷/杜凯琹轻取对手 晋级混双四强",
+        "url": "http://ent.people.com.cn/n1/2026/1211/c1012-40849350.html"
+      }
+    },
+    {
+      "name": "大江大河",
+      "difficulty": "green",
+      "words": ["黄河", "长江", "珠江", "黑龙江"],
+      "source": {
+        "title": "黄河壶口瀑布水量增大 现彩虹景观",
+        "url": "https://www.news.cn/politics/20261211/252cf24e8a1b4ec28b7f2d71c12dafa1/c.html"
+      }
+    },
+    {
+      "name": "名胜古迹",
+      "difficulty": "blue",
+      "words": ["长城", "故宫", "黄鹤楼", "兵马俑"],
+      "source": {
+        "title": "金山岭长城银装素裹",
+        "url": "http://pic.people.com.cn/n1/2026/1211/c1016-40849742.html"
+      }
+    },
+    {
+      "name": "冬日物候",
+      "difficulty": "purple",
+      "words": ["银杏", "柿子", "冰雾", "雾凇"],
+      "source": {
+        "title": "冬日银杏一树金黄，景美如画",
+        "url": "http://v.people.cn/n1/2026/1211/c431305-40849581.html"
+      }
+    }
+  ]
+}
