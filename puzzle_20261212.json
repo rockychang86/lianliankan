@@ -1,0 +1,41 @@
+{
+  "date": "2026-12-12",
+  "categories": [
+    {
+      "name": "雪中名胜",
+      "difficulty": "yellow",
+      "words": ["金山岭", "老牛湾", "泸沽湖", "花果山"],
+      "source": {
+        "title": "金山岭长城银装素裹",
+        "url": "http://society.people.com.cn/n1/2026/1212/c1008-40850068.html"
+      }
+    },
+    {
+      "name": "中华传统文化",
+      "difficulty": "green",
+      "words": ["汉服", "侗年", "青铜器", "老手艺"],
+      "source": {
+        "title": "汉服“出圈”催生新业态",
+        "url": "http://henan.people.com.cn/n2/2026/1212/c351638-41777425.html"
+      }
+    },
+    {
+      "name": "球类运动",
+      "difficulty": "blue",
+      "words": ["羽毛球", "乒乓球", "篮球", "足球"],
+      "source": {
+        "title": "世界羽联总决赛：国羽四项全部晋级四强",
+        "url": "http://ent.people.com.cn/n1/2026/1212/c1012-40850034.html"
+      }
+    },
+    {
+      "name": "冰雪运动",
+      "difficulty": "purple",
+      "words": ["花样滑冰", "速度滑冰", "单板滑雪", "冰壶"],
+      "source": {
+        "title": "周苡竹单板滑雪U型场地世界杯首秀夺冠",
+        "url": "http://ent.people.com.cn/n1/2026/1212/c1012-40850031.html"
+      }
+    }
+  ]
+}
