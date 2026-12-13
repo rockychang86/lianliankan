@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>词语连连看 — 2026-12-13</title>
+  <link rel="stylesheet" href="../assets/game.css">
+</head>
+<body>
+  <div class="page">
+    <header class="site-header">
+      <h1>词语连连看</h1>
+      <p class="date">2026-12-13</p>
+    </header>
+    <p class="instructions">选择 4 个你认为相关的词语，然后点击「提交」。</p>
+    <div class="mistakes-wrap">
+      <div class="mistakes">剩余机会：<span id="mistake-count">4</span> 次 <span class="dots" id="mistake-dots"></span></div>
+      <div id="flash-message" class="flash-overlay"></div>
+    </div>
+    <div class="solved-groups" id="solved-groups"></div>
+    <div class="grid" id="grid"></div>
+    <div class="controls">
+      <button class="primary" id="submit-btn" disabled>提交</button>
+    </div>
+    <div class="overlay hidden" id="overlay"></div>
+    <footer class="site-footer">
+      <a href="../archive.html">往期回顾</a> &middot; <a href="../index.html">今日题目</a>
+    </footer>
+  </div>
+  <script>
+    const PUZZLE_DATA = {"date": "2026-12-13", "categories": [{"name": "野生动物", "difficulty": "yellow", "words": ["熊猫", "丹顶鹤", "候鸟", "黑吼猴"], "source": {"title": "国内首对黑吼猴双胞胎亮相广州长隆", "url": "https://www.news.cn/politics/20261213/096f5f29016349d38658a1e725921ec8/c.html"}}, {"name": "名山", "difficulty": "green", "words": ["泰山", "黄山", "华山", "蒙山"], "source": {"title": "泰山山巅飞雪如画 古建覆雪生辉", "url": "http://v.people.cn/n1/2026/1213/c431305-40850350.html"}}, {"name": "江河湖泊", "difficulty": "blue", "words": ["黄河", "长江", "赛里木湖", "彝海"], "source": {"title": "黄河进入本年度封河关键期", "url": "http://society.people.com.cn/n1/2026/1213/c1008-40850376.html"}}, {"name": "中国科技", "difficulty": "purple", "words": ["空间站", "无人机", "高铁", "量子计算"], "source": {"title": "我科研团队在量子纠错领域达到关键里程碑", "url": "http://edu.people.com.cn/n1/2026/1211/c1006-40849445.html"}}]};
+  </script>
+  <script src="../assets/game.js"></script>
+</body>
+</html>
