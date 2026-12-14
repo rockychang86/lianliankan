@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>词语连连看 — 2026-12-14</title>
+  <link rel="stylesheet" href="../assets/game.css">
+</head>
+<body>
+  <div class="page">
+    <header class="site-header">
+      <h1>词语连连看</h1>
+      <p class="date">2026-12-14</p>
+    </header>
+    <p class="instructions">选择 4 个你认为相关的词语，然后点击「提交」。</p>
+    <div class="mistakes-wrap">
+      <div class="mistakes">剩余机会：<span id="mistake-count">4</span> 次 <span class="dots" id="mistake-dots"></span></div>
+      <div id="flash-message" class="flash-overlay"></div>
+    </div>
+    <div class="solved-groups" id="solved-groups"></div>
+    <div class="grid" id="grid"></div>
+    <div class="controls">
+      <button class="primary" id="submit-btn" disabled>提交</button>
+    </div>
+    <div class="overlay hidden" id="overlay"></div>
+    <footer class="site-footer">
+      <a href="../archive.html">往期回顾</a> &middot; <a href="../index.html">今日题目</a>
+    </footer>
+  </div>
+  <script>
+    const PUZZLE_DATA = {"date": "2026-12-14", "categories": [{"name": "自然现象", "difficulty": "yellow", "words": ["流星雨", "雾凇", "云海", "厄尔尼诺"], "source": {"title": "雪后老君山云海翻涌 宛若仙境", "url": "http://v.people.cn/n1/2026/1214/c431305-40850891.html"}}, {"name": "中华美食", "difficulty": "green", "words": ["大闸蟹", "柑橘", "烤鸭", "火锅"], "source": {"title": "苏状元赵奎：深耕大闸蟹全产业链", "url": "https://www.news.cn/food/20261209/2851de34a8d64799adfd4c0b478eca00/c.html"}}, {"name": "冬日文旅", "difficulty": "blue", "words": ["大雪人", "温泉", "地坑院", "水杉湿地"], "source": {"title": "哈尔滨音乐公园大雪人回归", "url": "https://www.news.cn/20261214/0517b57cfc89497ea9d9712d2af8a8ce/c.html"}}, {"name": "超级工程", "difficulty": "purple", "words": ["载人深潜", "水电站", "跨海大桥", "卫星互联网"], "source": {"title": "我国载人深潜再获新突破", "url": "https://news.cctv.com/2026/12/14/ARTIJaOJG8A005XhIQDqq443261214.shtml"}}]};
+  </script>
+  <script src="../assets/game.js"></script>
+</body>
+</html>
