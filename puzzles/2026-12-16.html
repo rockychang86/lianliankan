@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>词语连连看 — 2026-12-16</title>
+  <link rel="stylesheet" href="../assets/game.css">
+</head>
+<body>
+  <div class="page">
+    <header class="site-header">
+      <h1>词语连连看</h1>
+      <p class="date">2026-12-16</p>
+    </header>
+    <p class="instructions">选择 4 个你认为相关的词语，然后点击「提交」。</p>
+    <div class="mistakes-wrap">
+      <div class="mistakes">剩余机会：<span id="mistake-count">4</span> 次 <span class="dots" id="mistake-dots"></span></div>
+      <div id="flash-message" class="flash-overlay"></div>
+    </div>
+    <div class="solved-groups" id="solved-groups"></div>
+    <div class="grid" id="grid"></div>
+    <div class="controls">
+      <button class="primary" id="submit-btn" disabled>提交</button>
+    </div>
+    <div class="overlay hidden" id="overlay"></div>
+    <footer class="site-footer">
+      <a href="../archive.html">往期回顾</a> &middot; <a href="../index.html">今日题目</a>
+    </footer>
+  </div>
+  <script>
+    const PUZZLE_DATA = {"date": "2026-12-16", "categories": [{"name": "民族乐器", "difficulty": "yellow", "words": ["二胡", "琵琶", "古筝", "唢呐"]}, {"name": "文房四宝", "difficulty": "green", "words": ["毛笔", "宣纸", "砚台", "徽墨"], "source": {"title": "笔砚焕新 文房好物邂逅新生代", "url": "https://www.news.cn/politics/20261216/6afd2689aa8e4cec9a89d1969f1e4140/c.html"}}, {"name": "民间手工艺", "difficulty": "blue", "words": ["剪纸", "刺绣", "皮影", "风筝"]}, {"name": "戏曲剧种", "difficulty": "purple", "words": ["黄梅戏", "京剧", "越剧", "河北梆子"], "source": {"title": "新编河北梆子《钟馗》缘何火爆出圈", "url": "http://ent.people.com.cn/n1/2026/1216/c1012-40852109.html"}}]};
+  </script>
+  <script src="../assets/game.js"></script>
+</body>
+</html>
