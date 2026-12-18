@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>词语连连看 — 2026-12-18</title>
+  <link rel="stylesheet" href="../assets/game.css">
+</head>
+<body>
+  <div class="page">
+    <header class="site-header">
+      <h1>词语连连看</h1>
+      <p class="date">2026-12-18</p>
+    </header>
+    <p class="instructions">选择 4 个你认为相关的词语，然后点击「提交」。</p>
+    <div class="mistakes-wrap">
+      <div class="mistakes">剩余机会：<span id="mistake-count">4</span> 次 <span class="dots" id="mistake-dots"></span></div>
+      <div id="flash-message" class="flash-overlay"></div>
+    </div>
+    <div class="solved-groups" id="solved-groups"></div>
+    <div class="grid" id="grid"></div>
+    <div class="controls">
+      <button class="primary" id="submit-btn" disabled>提交</button>
+    </div>
+    <div class="overlay hidden" id="overlay"></div>
+    <footer class="site-footer">
+      <a href="../archive.html">往期回顾</a> &middot; <a href="../index.html">今日题目</a>
+    </footer>
+  </div>
+  <script>
+    const PUZZLE_DATA = {"date": "2026-12-18", "categories": [{"name": "民俗文化", "difficulty": "yellow", "words": ["芦笙节", "秦淮灯会", "汉服", "春晚"], "source": {"title": "南京：第41届秦淮灯会白鹭洲会场亮灯", "url": "https://photo.cctv.com/2026/12/18/PHOAyYrx2jwdjLrJsTiSagP7261218.shtml"}}, {"name": "大国重器", "difficulty": "green", "words": ["智神星一号", "盾构机", "人形机器人", "破冰船"], "source": {"title": "可重复使用火箭“智神星一号”完成飞行试验", "url": "https://news.cctv.com/2026/12/18/ARTIV4KAM1Sy9XNwkuPjS1DN261218.shtml"}}, {"name": "名山", "difficulty": "blue", "words": ["秦岭", "庐山", "黄山", "苍山"], "source": {"title": "冬日秦岭 橘果飘香", "url": "http://sn.people.com.cn/n2/2026/1218/c226647-41782680.html"}}, {"name": "冰雪", "difficulty": "purple", "words": ["雾凇", "冰花", "冰雪大世界", "冰雪经济"], "source": {"title": "冰雪经济升温", "url": "https://www.news.cn/fortune/20261218/2dbb2d7a090343efb35190ac4f0ab4dc/c.html"}}]};
+  </script>
+  <script src="../assets/game.js"></script>
+</body>
+</html>
