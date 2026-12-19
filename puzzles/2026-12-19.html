@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>词语连连看 — 2026-12-19</title>
+  <link rel="stylesheet" href="../assets/game.css">
+</head>
+<body>
+  <div class="page">
+    <header class="site-header">
+      <h1>词语连连看</h1>
+      <p class="date">2026-12-19</p>
+    </header>
+    <p class="instructions">选择 4 个你认为相关的词语，然后点击「提交」。</p>
+    <div class="mistakes-wrap">
+      <div class="mistakes">剩余机会：<span id="mistake-count">4</span> 次 <span class="dots" id="mistake-dots"></span></div>
+      <div id="flash-message" class="flash-overlay"></div>
+    </div>
+    <div class="solved-groups" id="solved-groups"></div>
+    <div class="grid" id="grid"></div>
+    <div class="controls">
+      <button class="primary" id="submit-btn" disabled>提交</button>
+    </div>
+    <div class="overlay hidden" id="overlay"></div>
+    <footer class="site-footer">
+      <a href="../archive.html">往期回顾</a> &middot; <a href="../index.html">今日题目</a>
+    </footer>
+  </div>
+  <script>
+    const PUZZLE_DATA = {"date": "2026-12-19", "categories": [{"name": "冬日景象", "difficulty": "yellow", "words": ["降雪", "雾凇", "冰挂", "云海"]}, {"name": "野生动物", "difficulty": "green", "words": ["雪豹", "火烈鸟", "野驴", "白鹭"]}, {"name": "冰雪旅游城镇", "difficulty": "blue", "words": ["雪乡", "崇礼", "绥芬河", "横道河子"], "source": {"title": "“中国雪乡”：冰雪旅游正火热", "url": "https://photo.cctv.com/2026/12/19/PHOAK1XF8twpMg90usW5y7q6261219.shtml"}}, {"name": "中华文化", "difficulty": "purple", "words": ["汉服", "元青花", "春晚", "辽代刺绣"], "source": {"title": "305件（套）元青花珍品集中亮相武汉展出", "url": "http://ent.people.com.cn/n1/2026/1219/c1012-40854271.html"}}]};
+  </script>
+  <script src="../assets/game.js"></script>
+</body>
+</html>
