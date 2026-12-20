@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>词语连连看 — 2026-12-20</title>
+  <link rel="stylesheet" href="../assets/game.css">
+</head>
+<body>
+  <div class="page">
+    <header class="site-header">
+      <h1>词语连连看</h1>
+      <p class="date">2026-12-20</p>
+    </header>
+    <p class="instructions">选择 4 个你认为相关的词语，然后点击「提交」。</p>
+    <div class="mistakes-wrap">
+      <div class="mistakes">剩余机会：<span id="mistake-count">4</span> 次 <span class="dots" id="mistake-dots"></span></div>
+      <div id="flash-message" class="flash-overlay"></div>
+    </div>
+    <div class="solved-groups" id="solved-groups"></div>
+    <div class="grid" id="grid"></div>
+    <div class="controls">
+      <button class="primary" id="submit-btn" disabled>提交</button>
+    </div>
+    <div class="overlay hidden" id="overlay"></div>
+    <footer class="site-footer">
+      <a href="../archive.html">往期回顾</a> &middot; <a href="../index.html">今日题目</a>
+    </footer>
+  </div>
+  <script>
+    const PUZZLE_DATA = {"date": "2026-12-20", "categories": [{"name": "名胜古迹", "difficulty": "yellow", "words": ["颐和园", "西湖", "庐山", "鼓浪屿"], "source": {"title": "世遗焕彩 一园千面——颐和园保护性修缮续文脉", "url": "https://www.news.cn/20261220/be7176ceb8ac4a488059b3f8bef8b9cb/c.html"}}, {"name": "冰雪赛事", "difficulty": "green", "words": ["冰球", "越野滑雪", "钢架雪车", "大冬会"], "source": {"title": "赵丹/林勤炜获得钢架雪车混合团体亚军", "url": "https://tv.cctv.com/2026/12/20/VIDE7M0rfS1ty9tfr54aRxAr261220.shtml"}}, {"name": "科技前沿", "difficulty": "blue", "words": ["神二十四", "遥感五十号", "人形机器人", "海上风电"], "source": {"title": "人形机器人产业标准体系建设指南发布", "url": "http://finance.people.com.cn/n1/2026/1220/c1004-40854457.html"}}, {"name": "考古发现", "difficulty": "purple", "words": ["石峁遗址", "岩画群", "陶器", "李小孩"], "source": {"title": "李小孩“回家”：珍贵文物展现北朝至隋时代图景", "url": "https://www.news.cn/local/20261220/cb765c5882144c62bbec52cda56547b7/c.html"}}]};
+  </script>
+  <script src="../assets/game.js"></script>
+</body>
+</html>
