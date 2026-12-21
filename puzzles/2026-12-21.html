@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>词语连连看 — 2026-12-21</title>
+  <link rel="stylesheet" href="../assets/game.css">
+</head>
+<body>
+  <div class="page">
+    <header class="site-header">
+      <h1>词语连连看</h1>
+      <p class="date">2026-12-21</p>
+    </header>
+    <p class="instructions">选择 4 个你认为相关的词语，然后点击「提交」。</p>
+    <div class="mistakes-wrap">
+      <div class="mistakes">剩余机会：<span id="mistake-count">4</span> 次 <span class="dots" id="mistake-dots"></span></div>
+      <div id="flash-message" class="flash-overlay"></div>
+    </div>
+    <div class="solved-groups" id="solved-groups"></div>
+    <div class="grid" id="grid"></div>
+    <div class="controls">
+      <button class="primary" id="submit-btn" disabled>提交</button>
+    </div>
+    <div class="overlay hidden" id="overlay"></div>
+    <footer class="site-footer">
+      <a href="../archive.html">往期回顾</a> &middot; <a href="../index.html">今日题目</a>
+    </footer>
+  </div>
+  <script>
+    const PUZZLE_DATA = {"date": "2026-12-21", "categories": [{"name": "名山", "difficulty": "yellow", "words": ["泰山", "华山", "长白山", "黄山"], "source": {"title": "黄山雪后初霁 迎客松银装素裹", "url": "https://www.news.cn/20261221/32c63206395b4a65b2cdacfa7a5e0a9f/c.html"}}, {"name": "湖泊", "difficulty": "green", "words": ["太湖", "洞庭湖", "青海湖", "异龙湖"]}, {"name": "大江大河", "difficulty": "blue", "words": ["长江", "珠江", "淮河", "黄河"]}, {"name": "海域", "difficulty": "purple", "words": ["渤海", "东海", "南海", "黄海"]}]};
+  </script>
+  <script src="../assets/game.js"></script>
+</body>
+</html>
