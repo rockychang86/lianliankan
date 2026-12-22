@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>词语连连看 — 2026-12-22</title>
+  <link rel="stylesheet" href="../assets/game.css">
+</head>
+<body>
+  <div class="page">
+    <header class="site-header">
+      <h1>词语连连看</h1>
+      <p class="date">2026-12-22</p>
+    </header>
+    <p class="instructions">选择 4 个你认为相关的词语，然后点击「提交」。</p>
+    <div class="mistakes-wrap">
+      <div class="mistakes">剩余机会：<span id="mistake-count">4</span> 次 <span class="dots" id="mistake-dots"></span></div>
+      <div id="flash-message" class="flash-overlay"></div>
+    </div>
+    <div class="solved-groups" id="solved-groups"></div>
+    <div class="grid" id="grid"></div>
+    <div class="controls">
+      <button class="primary" id="submit-btn" disabled>提交</button>
+    </div>
+    <div class="overlay hidden" id="overlay"></div>
+    <footer class="site-footer">
+      <a href="../archive.html">往期回顾</a> &middot; <a href="../index.html">今日题目</a>
+    </footer>
+  </div>
+  <script>
+    const PUZZLE_DATA = {"date": "2026-12-22", "categories": [{"name": "冬至的美食", "difficulty": "yellow", "words": ["饺子", "汤圆", "羊汤", "馄饨"], "source": {"title": "吃饺子 过冬至", "url": "https://www.news.cn/photo/20261222/f6b27418cf644eceb20ff3579cb2364d/c.html"}}, {"name": "冰雪运动", "difficulty": "green", "words": ["滑雪", "滑冰", "雪橇", "冰壶"], "source": {"title": "雪橇世界杯延庆站：德国队三冠收官", "url": "http://ent.people.com.cn/n1/2026/1222/c1012-40855366.html"}}, {"name": "冬季星空", "difficulty": "blue", "words": ["猎户座", "银河", "北斗", "启明星"], "source": {"title": "星空相册丨猎户座来啦！来看璀璨冬季星空", "url": "https://www.news.cn/photo/20261221/f981308153c84ccc9e63bbc872d87760/c.html"}}, {"name": "冬日雪景胜地", "difficulty": "purple", "words": ["崇礼", "太行", "贺兰", "婺源"], "source": {"title": "冰雪为媒 冬奥小城崇礼“圈粉”东南亚游客", "url": "https://www.news.cn/local/20261222/cc188f2b00e74d5ab99f85a628d42c73/c.html"}}]};
+  </script>
+  <script src="../assets/game.js"></script>
+</body>
+</html>
