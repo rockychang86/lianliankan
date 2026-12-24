@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>词语连连看 — 2026-12-24</title>
+  <link rel="stylesheet" href="../assets/game.css">
+</head>
+<body>
+  <div class="page">
+    <header class="site-header">
+      <h1>词语连连看</h1>
+      <p class="date">2026-12-24</p>
+    </header>
+    <p class="instructions">选择 4 个你认为相关的词语，然后点击「提交」。</p>
+    <div class="mistakes-wrap">
+      <div class="mistakes">剩余机会：<span id="mistake-count">4</span> 次 <span class="dots" id="mistake-dots"></span></div>
+      <div id="flash-message" class="flash-overlay"></div>
+    </div>
+    <div class="solved-groups" id="solved-groups"></div>
+    <div class="grid" id="grid"></div>
+    <div class="controls">
+      <button class="primary" id="submit-btn" disabled>提交</button>
+    </div>
+    <div class="overlay hidden" id="overlay"></div>
+    <footer class="site-footer">
+      <a href="../archive.html">往期回顾</a> &middot; <a href="../index.html">今日题目</a>
+    </footer>
+  </div>
+  <script>
+    const PUZZLE_DATA = {"date": "2026-12-24", "categories": [{"name": "中国近海", "difficulty": "yellow", "words": ["渤海", "黄海", "东海", "南海"]}, {"name": "大江大河", "difficulty": "green", "words": ["长江", "黄河", "珠江", "黑龙江"]}, {"name": "著名湖泊", "difficulty": "blue", "words": ["太湖", "青海湖", "洞庭湖", "鄱阳湖"]}, {"name": "星空天象", "difficulty": "purple", "words": ["满月", "土卫六", "星云", "银河"], "source": {"title": "年度最大满月将现身夜空，这份拍摄攻略请收好", "url": "http://kpzg.people.com.cn/n1/2026/1224/c404214-40856914.html"}}]};
+  </script>
+  <script src="../assets/game.js"></script>
+</body>
+</html>

@@ -1,9 +1,29 @@
 {
-  "date": "2026-12-09",
+  "date": "2026-12-24",
   "categories": [
-    {"name": "舌尖美味", "difficulty": "yellow", "words": ["苹果糖", "糖炒栗子", "老醋", "红薯"]},
-    {"name": "探月天象", "difficulty": "green", "words": ["嫦娥六号", "月壤", "月球", "超级月亮"]},
-    {"name": "冰雪景观", "difficulty": "blue", "words": ["雾凇", "雪原", "林海", "粉雪"]},
-    {"name": "北方冬日胜地", "difficulty": "purple", "words": ["哈尔滨", "呼伦贝尔", "赤峰", "崇礼"]}
+    {
+      "name": "中国近海",
+      "difficulty": "yellow",
+      "words": ["渤海", "黄海", "东海", "南海"]
+    },
+    {
+      "name": "大江大河",
+      "difficulty": "green",
+      "words": ["长江", "黄河", "珠江", "黑龙江"]
+    },
+    {
+      "name": "著名湖泊",
+      "difficulty": "blue",
+      "words": ["太湖", "青海湖", "洞庭湖", "鄱阳湖"]
+    },
+    {
+      "name": "星空天象",
+      "difficulty": "purple",
+      "words": ["满月", "土卫六", "星云", "银河"],
+      "source": {
+        "title": "年度最大满月将现身夜空，这份拍摄攻略请收好",
+        "url": "http://kpzg.people.com.cn/n1/2026/1224/c404214-40856914.html"
+      }
+    }
   ]
 }
