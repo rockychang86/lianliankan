@@ -1,0 +1,41 @@
+{
+  "date": "2026-12-25",
+  "categories": [
+    {
+      "name": "山林里的野兽",
+      "difficulty": "yellow",
+      "words": ["东北虎", "金钱豹", "猕猴", "梅花鹿"],
+      "source": {
+        "title": "“林海雪人”冬日出征守护虎豹家园",
+        "url": "https://www.news.cn/politics/20261225/ed1c16224b3d4122a64f8ddfb8df84ec/c.html"
+      }
+    },
+    {
+      "name": "水边的鸟",
+      "difficulty": "green",
+      "words": ["海鸥", "天鹅", "大雁", "白鹭"],
+      "source": {
+        "title": "赴冬日之约，万鸟云集云南洱源湿地",
+        "url": "http://v.people.cn/n1/2026/1225/c431305-40857873.html"
+      }
+    },
+    {
+      "name": "地上的冰雪景观",
+      "difficulty": "blue",
+      "words": ["雾凇", "冰莲花", "雪花", "冰灯"],
+      "source": {
+        "title": "零下30℃ 内蒙古根河“冰莲花”开了",
+        "url": "https://v.cctv.com/2026/12/24/VIDEUZe2bjUu3QuC8rNkisQc261224.shtml"
+      }
+    },
+    {
+      "name": "天空中的景象",
+      "difficulty": "purple",
+      "words": ["超级月亮", "丁达尔光", "彩虹", "极光"],
+      "source": {
+        "title": "年度最大满月亮相冬夜 一组“超级月亮”靓照来袭",
+        "url": "https://www.news.cn/tech/20261225/5d1c55555a9d4b61953edf71e4bfc12b/c.html"
+      }
+    }
+  ]
+}
