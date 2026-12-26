@@ -1,0 +1,29 @@
+{
+  "date": "2026-12-26",
+  "categories": [
+    {
+      "name": "中国的大江大河",
+      "difficulty": "yellow",
+      "words": ["长江", "黄河", "珠江", "怒江"]
+    },
+    {
+      "name": "新闻里的美食",
+      "difficulty": "green",
+      "words": ["小面", "湖鲜", "草莓", "芒果"]
+    },
+    {
+      "name": "冬天里的活动",
+      "difficulty": "blue",
+      "words": ["冬捕", "灯会", "冰球", "雪博会"],
+      "source": {
+        "title": "铁路服务“温暖”北国冬捕旅途",
+        "url": "https://www.news.cn/photo/20261226/1420ee0abf77474fb82554c667a07cfa/c.html"
+      }
+    },
+    {
+      "name": "考古遗址",
+      "difficulty": "purple",
+      "words": ["三星堆", "贾湖", "良渚", "殷墟"]
+    }
+  ]
+}
