@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-27",
+  "categories": [
+    {
+      "name": "体育项目",
+      "difficulty": "yellow",
+      "words": ["乒乓球", "篮球", "足球", "马拉松"]
+    },
+    {
+      "name": "迎接新年",
+      "difficulty": "green",
+      "words": ["生肖", "福字", "鲜花", "纪念币"]
+    },
+    {
+      "name": "现代科技与交通",
+      "difficulty": "blue",
+      "words": ["卫星", "地铁", "单轨", "机器人"]
+    },
+    {
+      "name": "新闻里的动物",
+      "difficulty": "purple",
+      "words": ["黑颈鹤", "大熊猫", "大黄鱼", "灰熊"]
+    }
+  ]
+}
