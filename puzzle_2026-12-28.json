@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-28",
+  "categories": [
+    {
+      "name": "太空探索",
+      "difficulty": "yellow",
+      "words": ["北斗", "嫦娥", "神舟", "空间站"]
+    },
+    {
+      "name": "自然天象",
+      "difficulty": "green",
+      "words": ["冰挂", "流凌", "木星合月", "云海"]
+    },
+    {
+      "name": "新闻里的地名",
+      "difficulty": "blue",
+      "words": ["武夷山", "壶口", "徽州", "六盘水"]
+    },
+    {
+      "name": "传统文化遗产",
+      "difficulty": "purple",
+      "words": ["徽墨", "东巴纸", "大运河", "妈祖"]
+    }
+  ]
+}
