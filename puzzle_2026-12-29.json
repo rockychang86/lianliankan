@@ -1,0 +1,37 @@
+{
+  "date": "2026-12-29",
+  "categories": [
+    {
+      "name": "体坛热点",
+      "difficulty": "yellow",
+      "words": ["郑钦文", "王霜", "村超", "台球"]
+    },
+    {
+      "name": "新闻里的名山",
+      "difficulty": "green",
+      "words": ["玉龙雪山", "长白山", "珠峰", "张家界"],
+      "source": {
+        "title": "冬游玉龙雪山",
+        "url": "http://pic.people.com.cn/n1/2026/1229/c1016-40859808.html"
+      }
+    },
+    {
+      "name": "迎新年活动",
+      "difficulty": "blue",
+      "words": ["迎春花市", "敦煌灯会", "大湾区灯会", "春节联欢晚会"],
+      "source": {
+        "title": "甘肃敦煌：打造灯会迎新年",
+        "url": "https://www.news.cn/culture/20261229/064b4a1a611949a3a16752f3203795b5/c.html"
+      }
+    },
+    {
+      "name": "湖海名胜",
+      "difficulty": "purple",
+      "words": ["西湖", "玄武湖", "金梦海湾", "惠河湿地"],
+      "source": {
+        "title": "山东济宁鱼台：冬日湿地风光好 水墨丹青入画来",
+        "url": "https://city.news.cctv.com/2026/12/23/VIDEKsQQv8JCq6aGnn911VTh261223.shtml"
+      }
+    }
+  ]
+}
