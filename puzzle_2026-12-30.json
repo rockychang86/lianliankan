@@ -1,0 +1,37 @@
+{
+  "date": "2026-12-30",
+  "categories": [
+    {
+      "name": "湖海名胜（水景）",
+      "difficulty": "yellow",
+      "words": ["西湖", "玄武湖", "金梦海湾", "惠河湿地"],
+      "source": {
+        "title": "浙江杭州：西湖美景醉游人",
+        "url": "http://society.people.com.cn/n1/2026/1230/c1008-40860486.html"
+      }
+    },
+    {
+      "name": "名胜古迹（人文）",
+      "difficulty": "green",
+      "words": ["故宫", "圆明园", "古北水镇", "绍兴"]
+    },
+    {
+      "name": "名山峡谷",
+      "difficulty": "blue",
+      "words": ["武夷山", "曾家山", "雷公山", "红石峡"],
+      "source": {
+        "title": "猕猴戏山林（雷公山国家级自然保护区）",
+        "url": "https://city.news.cctv.com/2026/12/23/VIDEucaUYt9x4DdHR66Q3FKX261223.shtml"
+      }
+    },
+    {
+      "name": "冬日景致",
+      "difficulty": "purple",
+      "words": ["雾凇", "云海", "冬樱花", "冰川"],
+      "source": {
+        "title": "曾家山雾凇美出圈",
+        "url": "https://city.news.cctv.com/2026/12/22/VIDEWGrPG4GfF9CQzx6mw2Jw261222.shtml"
+      }
+    }
+  ]
+}

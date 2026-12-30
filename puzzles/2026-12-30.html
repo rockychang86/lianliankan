@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>词语连连看 — 2026-12-30</title>
+  <link rel="stylesheet" href="../assets/game.css">
+</head>
+<body>
+  <div class="page">
+    <header class="site-header">
+      <h1>词语连连看</h1>
+      <p class="date">2026-12-30</p>
+    </header>
+    <p class="instructions">选择 4 个你认为相关的词语，然后点击「提交」。</p>
+    <div class="mistakes-wrap">
+      <div class="mistakes">剩余机会：<span id="mistake-count">4</span> 次 <span class="dots" id="mistake-dots"></span></div>
+      <div id="flash-message" class="flash-overlay"></div>
+    </div>
+    <div class="solved-groups" id="solved-groups"></div>
+    <div class="grid" id="grid"></div>
+    <div class="controls">
+      <button class="primary" id="submit-btn" disabled>提交</button>
+    </div>
+    <div class="overlay hidden" id="overlay"></div>
+    <footer class="site-footer">
+      <a href="../archive.html">往期回顾</a> &middot; <a href="../index.html">今日题目</a>
+    </footer>
+  </div>
+  <script>
+    const PUZZLE_DATA = {"date": "2026-12-30", "categories": [{"name": "湖海名胜（水景）", "difficulty": "yellow", "words": ["西湖", "玄武湖", "金梦海湾", "惠河湿地"], "source": {"title": "浙江杭州：西湖美景醉游人", "url": "http://society.people.com.cn/n1/2026/1230/c1008-40860486.html"}}, {"name": "名胜古迹（人文）", "difficulty": "green", "words": ["故宫", "圆明园", "古北水镇", "绍兴"]}, {"name": "名山峡谷", "difficulty": "blue", "words": ["武夷山", "曾家山", "雷公山", "红石峡"], "source": {"title": "猕猴戏山林（雷公山国家级自然保护区）", "url": "https://city.news.cctv.com/2026/12/23/VIDEucaUYt9x4DdHR66Q3FKX261223.shtml"}}, {"name": "冬日景致", "difficulty": "purple", "words": ["雾凇", "云海", "冬樱花", "冰川"], "source": {"title": "曾家山雾凇美出圈", "url": "https://city.news.cctv.com/2026/12/22/VIDEWGrPG4GfF9CQzx6mw2Jw261222.shtml"}}]};
+  </script>
+  <script src="../assets/game.js"></script>
+</body>
+</html>
