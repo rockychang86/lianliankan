@@ -1,0 +1,37 @@
+{
+  "date": "2026-12-31",
+  "categories": [
+    {
+      "name": "过年美食",
+      "difficulty": "yellow",
+      "words": ["饺子", "年糕", "汤圆", "腊八粥"],
+      "source": {
+        "title": "非遗美食迎来四方宾客 沉浸式感受中餐里的“烟火人间”",
+        "url": "https://news.cctv.com/2026/12/31/ARTIFempOWo77jRI3CcPk6T8261231.shtml"
+      }
+    },
+    {
+      "name": "冰雪运动",
+      "difficulty": "green",
+      "words": ["滑雪", "滑冰", "冰壶", "冰球"],
+      "source": {
+        "title": "长春大冬会滑雪登山测试赛完成全项目全流程演练",
+        "url": "https://www.news.cn/sports/20261231/8d4991610c19458bb49276e4dc9e2414/c.html"
+      }
+    },
+    {
+      "name": "冬日景物",
+      "difficulty": "blue",
+      "words": ["冰灯", "雪人", "腊梅", "冰凌"],
+      "source": {
+        "title": "哈尔滨：冰雪季持续上新 解锁多元冰雪体验",
+        "url": "https://tv.cctv.com/2026/12/31/VIDE6XHJteV0i1hKma4GWvqH261231.shtml"
+      }
+    },
+    {
+      "name": "二十四节气（冬）",
+      "difficulty": "purple",
+      "words": ["立冬", "大雪", "冬至", "小寒"]
+    }
+  ]
+}

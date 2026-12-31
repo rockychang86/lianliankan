@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>词语连连看 — 2026-12-31</title>
+  <link rel="stylesheet" href="../assets/game.css">
+</head>
+<body>
+  <div class="page">
+    <header class="site-header">
+      <h1>词语连连看</h1>
+      <p class="date">2026-12-31</p>
+    </header>
+    <p class="instructions">选择 4 个你认为相关的词语，然后点击「提交」。</p>
+    <div class="mistakes-wrap">
+      <div class="mistakes">剩余机会：<span id="mistake-count">4</span> 次 <span class="dots" id="mistake-dots"></span></div>
+      <div id="flash-message" class="flash-overlay"></div>
+    </div>
+    <div class="solved-groups" id="solved-groups"></div>
+    <div class="grid" id="grid"></div>
+    <div class="controls">
+      <button class="primary" id="submit-btn" disabled>提交</button>
+    </div>
+    <div class="overlay hidden" id="overlay"></div>
+    <footer class="site-footer">
+      <a href="../archive.html">往期回顾</a> &middot; <a href="../index.html">今日题目</a>
+    </footer>
+  </div>
+  <script>
+    const PUZZLE_DATA = {"date": "2026-12-31", "categories": [{"name": "过年美食", "difficulty": "yellow", "words": ["饺子", "年糕", "汤圆", "腊八粥"], "source": {"title": "非遗美食迎来四方宾客 沉浸式感受中餐里的“烟火人间”", "url": "https://news.cctv.com/2026/12/31/ARTIFempOWo77jRI3CcPk6T8261231.shtml"}}, {"name": "冰雪运动", "difficulty": "green", "words": ["滑雪", "滑冰", "冰壶", "冰球"], "source": {"title": "长春大冬会滑雪登山测试赛完成全项目全流程演练", "url": "https://www.news.cn/sports/20261231/8d4991610c19458bb49276e4dc9e2414/c.html"}}, {"name": "冬日景物", "difficulty": "blue", "words": ["冰灯", "雪人", "腊梅", "冰凌"], "source": {"title": "哈尔滨：冰雪季持续上新 解锁多元冰雪体验", "url": "https://tv.cctv.com/2026/12/31/VIDE6XHJteV0i1hKma4GWvqH261231.shtml"}}, {"name": "二十四节气（冬）", "difficulty": "purple", "words": ["立冬", "大雪", "冬至", "小寒"]}]};
+  </script>
+  <script src="../assets/game.js"></script>
+</body>
+</html>
