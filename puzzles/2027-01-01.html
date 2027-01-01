@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>词语连连看 — 2027-01-01</title>
+  <link rel="stylesheet" href="../assets/game.css">
+</head>
+<body>
+  <div class="page">
+    <header class="site-header">
+      <h1>词语连连看</h1>
+      <p class="date">2027-01-01</p>
+    </header>
+    <p class="instructions">选择 4 个你认为相关的词语，然后点击「提交」。</p>
+    <div class="mistakes-wrap">
+      <div class="mistakes">剩余机会：<span id="mistake-count">4</span> 次 <span class="dots" id="mistake-dots"></span></div>
+      <div id="flash-message" class="flash-overlay"></div>
+    </div>
+    <div class="solved-groups" id="solved-groups"></div>
+    <div class="grid" id="grid"></div>
+    <div class="controls">
+      <button class="primary" id="submit-btn" disabled>提交</button>
+    </div>
+    <div class="overlay hidden" id="overlay"></div>
+    <footer class="site-footer">
+      <a href="../archive.html">往期回顾</a> &middot; <a href="../index.html">今日题目</a>
+    </footer>
+  </div>
+  <script>
+    const PUZZLE_DATA = {"date": "2027-01-01", "categories": [{"name": "野生动物", "difficulty": "yellow", "words": ["大熊猫", "猕猴", "黑脸琵鹭", "文昌鱼"], "source": {"title": "黑脸琵鹭为何“偏爱”深圳？", "url": "http://env.people.com.cn/n1/2027/0101/c1010-40861680.html"}}, {"name": "风景名胜", "difficulty": "green", "words": ["武夷山", "玄武湖", "红石峡", "古北水镇"], "source": {"title": "直播中国：福建南平武夷山", "url": "https://livechina.cctv.com/live_zb/LIVE3139.html"}}, {"name": "元旦活动", "difficulty": "blue", "words": ["升旗仪式", "冬捕", "年宵花", "跨年游"], "source": {"title": "冰天雪地享“渔猎风情”", "url": "http://hlj.people.com.cn/n2/2026/1231/c220005-41795340.html"}}, {"name": "冬日天象", "difficulty": "purple", "words": ["雾凇", "丁达尔光", "日照金山", "寒潮"], "source": {"title": "曾家山雾凇美出圈", "url": "https://city.news.cctv.com/2026/12/22/VIDEWGrPG4GfF9CQzx6mw2Jw261222.shtml"}}]};
+  </script>
+  <script src="../assets/game.js"></script>
+</body>
+</html>
