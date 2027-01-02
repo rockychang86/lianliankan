@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>词语连连看 — 2027-01-02</title>
+  <link rel="stylesheet" href="../assets/game.css">
+</head>
+<body>
+  <div class="page">
+    <header class="site-header">
+      <h1>词语连连看</h1>
+      <p class="date">2027-01-02</p>
+    </header>
+    <p class="instructions">选择 4 个你认为相关的词语，然后点击「提交」。</p>
+    <div class="mistakes-wrap">
+      <div class="mistakes">剩余机会：<span id="mistake-count">4</span> 次 <span class="dots" id="mistake-dots"></span></div>
+      <div id="flash-message" class="flash-overlay"></div>
+    </div>
+    <div class="solved-groups" id="solved-groups"></div>
+    <div class="grid" id="grid"></div>
+    <div class="controls">
+      <button class="primary" id="submit-btn" disabled>提交</button>
+    </div>
+    <div class="overlay hidden" id="overlay"></div>
+    <footer class="site-footer">
+      <a href="../archive.html">往期回顾</a> &middot; <a href="../index.html">今日题目</a>
+    </footer>
+  </div>
+  <script>
+    const PUZZLE_DATA = {"date": "2027-01-02", "categories": [{"name": "农产与美食", "difficulty": "yellow", "words": ["臊子面", "小砂糖橘", "晚熟芒果", "椰子"], "source": {"title": "甘肃会宁：“新年第一碗臊子面，是咱热乎乎的暖心饭”", "url": "http://society.people.com.cn/n1/2027/0102/c1008-40862006.html"}}, {"name": "冰雪景观", "difficulty": "green", "words": ["冰雪大世界", "冰雕", "滑雪场", "冰雪嘉年华"], "source": {"title": "哈尔滨：冰雪大世界焰火璀璨 游客齐聚辞旧迎新", "url": "https://photo.cctv.com/2027/01/01/PHOA765hUcfy0vLEopUB52i9270101.shtml"}}, {"name": "科技成就", "difficulty": "blue", "words": ["人造太阳", "人形机器人", "蛟龙号", "南极考察"], "source": {"title": "我国“人造太阳”关键技术取得重大突破", "url": "http://kpzg.people.com.cn/n1/2027/0102/c404214-40862040.html"}}, {"name": "自然山水", "difficulty": "purple", "words": ["鸣沙山", "月牙泉", "滇池", "惠河湿地"], "source": {"title": "沙雪相映 鸣沙山月牙泉迎新年首批游客", "url": "https://tv.cctv.com/2027/01/02/VIDEbReTYArj8rUBN5bcPATa270102.shtml"}}]};
+  </script>
+  <script src="../assets/game.js"></script>
+</body>
+</html>
